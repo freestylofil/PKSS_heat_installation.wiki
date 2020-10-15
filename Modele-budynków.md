@@ -6,7 +6,6 @@ Dane otrzymywane:
 Dane wysyłane:
 * Tpcob
 * Fcob
-* Temperatury Th i Tr do celów logowania (?)
 
 Z temperatur Tpcob i przepływów poszczególnych budynków Fcob można wyznaczyć temperaturę wody powracającej Tpco.
 
