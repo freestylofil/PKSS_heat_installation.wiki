@@ -2,6 +2,7 @@ Welcome to the PKSS_heat_installation wiki!
 
 
 4. Model wymiennika ciepła
+
 Moim wstępnym pomysłem jest napisanie modelu w pythonie przy użyciu SciPy do modelowania równań różniczkowych oraz socket do komunikacji po sieci. 
 To, co mój model udostępni to wartości temperatur Tpm oraz Tzco. 
 To, co potrzebuję od innych to:
